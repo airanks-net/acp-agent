@@ -7,7 +7,7 @@ name = "airanks-acp-agent"
 version = "1.0.0"
 description = "AIR (airanks) ACP agent — an Agent Connect Protocol server exposing AI optimization rankings (AIR score, tracked stats, AI-file posture, search) for any domain, callable from any ACP hub or catalog. Same auth as every AIR client. https://airanks.net"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Jeremy Schoemaker", url = "https://airanks.net" }]
 keywords = [
