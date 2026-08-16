@@ -189,7 +189,7 @@ Resolution order:
 |---|---|---|
 | 1️⃣ | **`AIR_API_KEY` env var** | Explicit intent — always attaches. |
 | 2️⃣ | **`~/.config/air/auth.json`** | The file `air login` writes. A token loaded from here only attaches to requests aimed at the host it was saved for. |
-| 3️⃣ | **Anonymous** | No token — subject to the anonymous rate limit (honored via `Retry-After`). |
+| 3️⃣ | **Anonymous** | No token attached — the API now rejects these with `401 authentication_required`. A free account gets you a token at [airanks.net/tokens](https://airanks.net/tokens), or run `air login`. |
 
 ## 🗂️ Layout
 
